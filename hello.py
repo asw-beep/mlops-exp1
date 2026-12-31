@@ -1,5 +1,5 @@
 def greet(name):
-    return f"Hello, {name}! Welcome to the MLOps lab."
+    return f"Hello, {name}! Welcome to MLOps Lab 2."
 
 
 if __name__ == "__main__":
